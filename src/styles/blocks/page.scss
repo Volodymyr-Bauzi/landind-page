@@ -1,5 +1,5 @@
 .page {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   color: $main-text-color;
   font-size: 16px;
   line-height: 140%;
@@ -16,7 +16,7 @@
     margin: 0;
     min-width: 320px;
 
-    cursor: url("../images/cursor-mouse.png"), auto;
+    cursor: url('../images/cursor-mouse.png'), auto;
   }
 
   &__menu {

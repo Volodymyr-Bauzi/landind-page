@@ -21,10 +21,12 @@
       width: max-content;
       position: absolute;
       line-height: 32px;
-      left: 32px;
+      left: 36px;
       transform: scale(0);
       transform-origin: right;
       color: $main-text-color;
+      padding-inline: 16px;
+      background-color: rgba($main-bg-color, 0.6);
       font-family: Inter, sans-serif;
       font-weight: 700;
       font-size: 12px;
@@ -38,7 +40,7 @@
 
     &:hover::before {
       content: '+1 234 555-55-55';
-      left: -148px;
+      left: -176px;
       opacity: 1;
       transform: scale(1);
     }

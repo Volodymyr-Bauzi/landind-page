@@ -2,6 +2,7 @@
   padding: 0;
 
   &__photo {
+    width: 100%;
     cursor: pointer;
 
     @include hover(transform, scale(1.05));
@@ -13,7 +14,7 @@
   }
 
   &__category {
-    font-family: "Space Mono", monospace;
+    font-family: 'Space Mono', monospace;
     font-weight: 400;
 
     @include on-desktop {
